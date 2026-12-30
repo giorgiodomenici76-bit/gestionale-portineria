@@ -19,18 +19,20 @@ small{color:#6b7480} a{color:#1b5a8a}
 <div class="box"><b>En bref :</b> l'application ne collecte, n'envoie et ne vend aucune donnée. Tout ce que vous écrivez reste sur vos ordinateurs et dans le fichier partagé que vous choisissez.</div>
 
 <h2>Quelles données l'application traite</h2>
-<p>L'application sert à tenir le registre de travail de la conciergerie. Elle contient ce que vous saisissez :</p>
+<p>L'application sert à tenir le registre de travail de la conciergerie. Elle contient uniquement ce que vous saisissez ou joignez :</p>
 <ul>
-<li>consignes entre les services ;</li>
-<li>réservations ;</li>
-<li>excursions ;</li>
-<li>signalements ;</li>
-<li>mouvements ;</li>
-<li>sorties de la navette ;</li>
-<li>onglets sur mesure ;</li>
-<li>initiales des opérateurs.</li>
+<li><b>consignes entre les services</b> : chambre ou nom du client, texte, mises à jour et photos ;</li>
+<li><b>réservations et excursions</b> : nom du client, chambre, date et heure, nombre de personnes, montants et notes ;</li>
+<li><b>signalements</b> : nom du client, chambre, description et actions menées ;</li>
+<li><b>Billetterie, mouvements</b> : nom du voyageur, service, date du voyage, montants, notes, billets et reçus joints (photos ou PDF) ;</li>
+<li><b>Billetterie, cartes de paiement</b> : nom de la carte, usage, 4 derniers chiffres, notes ; si vous les saisissez, aussi le numéro complet, la date d'expiration et le titulaire ;</li>
+<li><b>Billetterie, voyageurs connus</b> : nom et, si vous les saisissez, numéros des cartes de fidélité, e-mail, mot de passe du compte, préférence de place et notes ;</li>
+<li><b>restaurants et agences</b> : nom, personne de contact, téléphone, e-mail, adresse et notes ;</li>
+<li><b>journaux et navette</b> : décomptes, horaires, chauffeur et notes ;</li>
+<li><b>onglets sur mesure</b> : les champs que vous créez ;</li>
+<li><b>opérateurs</b> : nom et initiales, avec la date et l'heure de leurs modifications.</li>
 </ul>
-<p>Ces données peuvent concerner les clients de votre établissement : le responsable du traitement est votre établissement, et non le développeur de l'application.</p>
+<p>L'application utilise ces données uniquement pour les afficher, les rechercher, les imprimer et les exporter pour vous. Elles peuvent concerner les clients et le personnel : le responsable du traitement est votre établissement, et non le développeur de l'application. Toute personne qui souhaite consulter, corriger ou supprimer ses données s'adresse à l'établissement.</p>
 
 <h2>Où elles sont enregistrées</h2>
 <ul>
@@ -46,20 +48,25 @@ small{color:#6b7480} a{color:#1b5a8a}
 <li>Aucune statistique d'utilisation, aucun suivi, aucune publicité.</li>
 <li>Elle n'accède ni à la caméra, ni au micro, ni à la position, ni aux contacts. Les photos et documents joints sont uniquement ceux que vous choisissez.</li>
 </ul>
+<p>L'application utilise Microsoft Edge WebView2, un composant de Windows soumis à la <a href="https://privacy.microsoft.com/fr-fr/privacystatement">déclaration de confidentialité de Microsoft</a>. S'il est absent, le programme d'installation le télécharge depuis Microsoft.</p>
 
 <h2>Sécurité</h2>
+<p><b>Données chiffrées.</b> Les données suivantes sont chiffrées sur l'ordinateur avant d'être enregistrées, avec le mot de passe de l'espace Cartes choisi par l'établissement :</p>
 <ul>
-<li>Les numéros complets des cartes de la billetterie sont <b>chiffrés sur l'ordinateur</b> avec un mot de passe choisi par l'établissement, avant d'être enregistrés.</li>
-<li>Le code de sécurité des cartes (CVV) n'est jamais enregistré.</li>
-<li>L'accès au fichier partagé dépend des autorisations de votre réseau.</li>
+<li>cartes de paiement : numéro complet, date d'expiration et titulaire ;</li>
+<li>voyageurs connus : numéros des cartes de fidélité, e-mail, mot de passe du compte, préférence de place et notes.</li>
 </ul>
+<p>Toute personne qui connaît le mot de passe de l'espace Cartes peut les lire. Ce mot de passe n'est pas enregistré : l'application n'en conserve qu'une empreinte pour le vérifier.</p>
+<p><b>Données non chiffrées.</b> Tout le reste est lisible par toute personne qui peut ouvrir le fichier partagé, les sauvegardes ou l'ordinateur. Cela comprend les noms, les 4 derniers chiffres des cartes, les photos, ainsi que les billets et reçus joints. L'accès dépend des autorisations de votre réseau et de vos ordinateurs.</p>
+<p>L'application n'a pas de champ pour le code de sécurité des cartes (CVV) : ne l'écrivez pas dans les notes.</p>
 
 <h2>Suppression</h2>
 <p>Pour supprimer les données :</p>
 <ul>
-<li>utilisez <i>Paramètres → Maintenance → Effacer les données de cet ordinateur</i> ;</li>
-<li>ou désinstallez l'application ;</li>
-<li>le fichier partagé et les sauvegardes sont à supprimer par vos soins dans le dossier où ils se trouvent.</li>
+<li>les éléments se suppriment un par un dans l'application ;</li>
+<li><i>Paramètres → Maintenance → Effacer les données de cet ordinateur</i> efface la copie de ce PC ;</li>
+<li>si vous avez installé l'application avec le programme d'installation, choisissez aussi de supprimer ses données lors de la désinstallation ;</li>
+<li>le fichier partagé, les copies quotidiennes (les 14 dernières), les sauvegardes et les fichiers Excel sont à supprimer par vos soins dans les dossiers où ils se trouvent.</li>
 </ul>
 
 <h2>Contact</h2>
